@@ -1,0 +1,83 @@
+.abayasPage {
+  min-height: 100vh;
+  padding: 30px 18px 70px;
+  background: #f7f7f7;
+}
+
+.abayasContainer {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.abayasTitle {
+  margin: 0 0 22px;
+  font-size: 28px;
+  color: #767272f5;
+  text-align: right;
+}
+
+/* ✅ زودنا المسافة بين الكروت */
+.abayasGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 50px; /* 👈 المسافة بين الصور */
+}
+
+/* ✅ الديسكتوب عمودين + مسافة أكبر */
+@media (min-width: 900px) {
+  .abayasGrid {
+    grid-template-columns: 1fr 1fr;
+    gap: 90px;
+  }
+}
+
+.abayaCard {
+  width: 100%;
+}
+
+/* ✅ الإطار */
+.abayaImgWrap {
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* ✅ حركة خفيفة */
+.abayaImgWrap:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.12);
+}
+
+.abayaImgWrap img {
+  width: 100%;
+  height: 560px;
+  object-fit: cover;
+  display: block;
+}
+
+/* ✅ خلي النص بعيد شوي عن الصورة */
+.abayaInfo {
+  margin-top: 16px;
+  padding: 0 6px;
+  text-align: left;
+  direction: ltr;
+}
+
+.abayaName {
+  font-size: 17px;
+  font-weight: 600;
+  color: #1f1f1f;
+  letter-spacing: 0.5px;
+}
+
+/* ✅ السعر بشكل مرتب */
+.abayaPrice {
+  margin-top: 10px;
+  font-size: 22px;
+  font-weight: 800;
+  color: #111;
+  letter-spacing: 0.8px;
+}

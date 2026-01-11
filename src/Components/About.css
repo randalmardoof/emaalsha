@@ -1,0 +1,19 @@
+.about-container {
+  direction: rtl;
+  font-family: "Cairo", sans-serif;
+}
+
+.about-title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.about-text {
+  font-size: 16px;
+  line-height: 2; /*  مسافة مريحة */
+  white-space: normal; /*  يسمح بالنزول سطر */
+  word-wrap: break-word; /*  يكسر السطر عند الحاجة */
+  overflow-wrap: break-word; /*  دعم إضافي */
+  text-align: right;
+}

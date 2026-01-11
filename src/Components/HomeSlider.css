@@ -1,0 +1,48 @@
+.triple-slider {
+  width: 100%;
+  height: 560px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px; /* مسافة بسيطة بين الصور */
+  overflow: hidden;
+  margin: 40px 0;
+}
+
+.slide {
+  transition: all 0.8s ease-in-out;
+  border-radius: 14px;
+  object-fit: cover;
+}
+
+/* الصورة الوسط */
+.slide.center {
+  width: 420px;
+  opacity: 1;
+  transform: scale(1);
+  z-index: 2;
+}
+
+/* الصور الجانبية */
+.slide.side {
+  width: 300px;
+  opacity: 0.6;
+  transform: scale(0.9);
+  z-index: 1;
+}
+
+/* للجوال */
+@media (max-width: 768px) {
+  .triple-slider {
+    height: 420px;
+    gap: 16px;
+  }
+
+  .slide.center {
+    width: 260px;
+  }
+
+  .slide.side {
+    width: 200px;
+  }
+}
