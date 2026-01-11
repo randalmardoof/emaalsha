@@ -1,4 +1,4 @@
-import logo from "./logo.svg";
+
 import "./App.css";
 import Headers from "./Components/Headers";
 import Footer from "./Components/Footer";
